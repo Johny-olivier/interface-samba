@@ -1,73 +1,42 @@
-# Welcome to your Lovable project
+# Interface Samba
 
-## Project info
+Interface de gestion pour un serveur Samba. Cette application permet de visualiser l'état du serveur, de gérer les dossiers partagés, les utilisateurs, les permissions, et de consulter l'historique des activités.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Technologies utilisées
 
-## How can I edit this code?
+- **React** avec **TypeScript**
+- **Vite** pour le build et le développement
+- **Tailwind CSS** pour le stylage
+- **shadcn-ui** pour les composants d'interface
+- **Lucide React** pour les icônes
+- **Recharts** pour les graphiques de stockage
 
-There are several ways of editing your application.
+## Installation
 
-**Use Lovable**
+Assurez-vous d'avoir Node.js installé sur votre machine.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+```bash
+# Cloner le dépôt (si ce n'est pas déjà fait)
+# cd interface-samba
 
-Changes made via Lovable will be committed automatically to this repo.
+# Installer les dépendances
+npm install
+```
 
-**Use your preferred IDE**
+## Utilisation
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Pour lancer le serveur de développement :
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+L'application sera accessible par défaut à l'adresse [http://localhost:8080](http://localhost:8080).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Fonctionnalités
 
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- **Tableau de bord** : Aperçu de l'état du serveur et statistiques de stockage.
+- **Gestion des dossiers** : Liste et configuration des partages Samba.
+- **Gestion des utilisateurs** : Administration des comptes utilisateurs Samba.
+- **Permissions** : Contrôle des accès aux différents partages.
+- **Historique** : Journal des activités et des alertes.
